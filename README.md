@@ -4,6 +4,7 @@ Full-Stack & AI Engineer building TypeScript, React, Python/FastAPI, and WebRTC 
 
 - **Portfolio:** [my-portfolio-ten-olive-80.vercel.app](https://my-portfolio-ten-olive-80.vercel.app)
 - **LinkedIn:** [linkedin.com/in/gaurav-chaudhary-5bb4982b7](https://www.linkedin.com/in/gaurav-chaudhary-5bb4982b7)
+- **Instagram:** [Instagram.com/in/gaurav_chaudhary76-5bb4982b7](https://www.instagram.com/gaurav_chaudhary76/)
 
 ---
 
