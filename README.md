@@ -24,6 +24,9 @@ Full-Stack & AI Engineer building TypeScript, React, Python/FastAPI, and WebRTC 
 
 - **[microsoft/data-formulator](https://github.com/microsoft/data-formulator)** — Fixed still map title placement and prevented duplicate titles in share cards.
 - **[OpsiMate/OpsiMate](https://github.com/OpsiMate/OpsiMate)** — Split playground mock handlers into per-API-area modules; refactored webhook handlers out of `AlertController`.
+- **[LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research)** — Guarded OpenLibrary identifiers lookup against missing/null values.
+- **[goodnight000/api-anything](https://github.com/goodnight000/api-anything)** — Improved schema/spec handling reliability.
+- **[lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)** — Contributed Japanese learner content & community dataset updates.
 
 ---
 
