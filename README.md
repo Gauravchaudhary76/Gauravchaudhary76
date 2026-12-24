@@ -12,6 +12,7 @@ Full-Stack & AI Engineer building TypeScript, React, Python/FastAPI, and WebRTC 
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **[KINORA](https://github.com/Gauravchaudhary76/KINORA)** | Home workouts, calisthenics academy, AI posture coach, GPS run tracking, and FuelScan nutrition | React, TypeScript, Vite, Supabase, MediaPipe, Three.js | [Live Demo](https://kinora-fitness.vercel.app) |
 | **[citelens-hai](https://github.com/Gauravchaudhary76/citelens-hai)** | Explainable Mini RAG workbench with MMR diversity, Cohere reranking, confidence-gated refusal, and inline citations | Next.js, TypeScript, Cohere, Groq, Pinecone | [Live Demo](https://citelens-hai.vercel.app) |
 | **[PocketDesk](https://github.com/Gauravchaudhary76/PocketDesk)** | Low-latency remote access platform to view, control, and manage Windows 10/11 from mobile and web via WebRTC | TypeScript, React, React Native, FastAPI, WebRTC | [Repo](https://github.com/Gauravchaudhary76/PocketDesk) |
 | **[single-click-assistant](https://github.com/Gauravchaudhary76/single-click-assistant)** | Offline-first eye-blink controlled assistive communication and caregiver safety system | TypeScript, React, FastAPI, MediaPipe, OpenCV | [Repo](https://github.com/Gauravchaudhary76/single-click-assistant) |
